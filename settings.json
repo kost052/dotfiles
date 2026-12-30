@@ -1,0 +1,40 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://192.168.1.36:8080",
+    "ANTHROPIC_AUTH_TOKEN": "strata-local",
+    "ANTHROPIC_MODEL": "qwen4-35b-a3b-ud-q4_k_m",
+    "ANTHROPIC_SMALL_FAST_MODEL": "qwen4-35b-a3b-ud-q4_k_m",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "qwen4-35b-a3b-ud-q4_k_m",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "qwen4-35b-a3b-ud-q4_k_m",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "qwen4-35b-a3b-ud-q4_k_m",
+    "CLAUDE_CODE_DISABLE_TERMINAL_TITLE": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "DISABLE_AUTOUPDATER": "1",
+    "DISABLE_TELEMETRY": "1",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "524288",
+    "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "65536",
+    "CLAUDE_CODE_AUTO_MODE_SERVER": "0",
+    "CLAUDE_CODE_AUTO_MODE_MODEL": "claude-opus-5-6"
+  },
+  "permissions": {
+    "deny": [
+      "Agent",
+      "Workflow"
+    ]
+  },
+  "model": "opus",
+  "enableWorkflows": false,
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "autoCompactWindow": 512000
+    },
+    "qwen4-35b-a3b-ud-q4_k_m": {
+      "effortLevel": "max"
+    }
+  },
+  "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "auto",
+  "autoCompactEnabled": true,
+  "switchModelsOnFlag": true
+}
